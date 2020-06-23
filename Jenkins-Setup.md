@@ -2,4 +2,7 @@
 
 1. Download Docker image to the local 
 2. git clone https://github.com/sasikumarduraisamy/YAML.git
-2. kubectl create -f jenkins-deployment.yaml --namespace jenkins
+3. K8s Setup
+
+   * kubectl create -f jenkins-deployment.yaml --namespace jenkins
+
